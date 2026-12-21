@@ -1,0 +1,507 @@
+.checkout .demoNote {
+  margin-top: 9px;
+}
+.revision,
+.paidNotice {
+  background: #fff4e9;
+  color: #92400b;
+  font-size: 13px;
+  padding: 13px 15px;
+  margin: 12px 0;
+  border-radius: 13px;
+}
+.paidNotice {
+  background: #eaf9f2;
+  color: #096747;
+}
+.paidNotice p {
+  margin: 4px 0 8px;
+}
+.paidNotice .text,
+.failDemo {
+  font-size: 12px;
+  color: #635b56;
+}
+.paySheet {
+  font-size: 14px;
+  margin-top: 18px;
+  overflow-wrap: anywhere;
+}
+.paySheet small {
+  color: var(--muted);
+  font-size: 12px;
+  flex: none;
+}
+.paySheet ul {
+  list-style: none;
+  padding: 0;
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 12px;
+  font-weight: 700;
+}
+.paySheet .failDemo {
+  display: flex;
+  margin: 14px auto 0;
+}
+.billCompare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.billCompare th,
+.billCompare td {
+  padding: 5px 0;
+  text-align: right;
+  font-weight: 600;
+}
+.billCompare th:first-child {
+  text-align: left;
+}
+.billCompare thead th {
+  color: var(--muted);
+  font-weight: 800;
+  font-size: 12px;
+}
+.billCompare td:last-child {
+  font-weight: 800;
+}
+.billCompare tfoot > * :is(th, td) {
+  border-top: 1px dashed #d9d6d4;
+  padding-top: 12px;
+  font-size: 16px;
+  font-weight: 800;
+}
+.orders {
+  margin: auto;
+  max-width: 920px;
+}
+.orderNav {
+  margin-bottom: 21px;
+  font-size: 13px;
+}
+.orderNav .back {
+  margin: 0;
+}
+.orders h1 {
+  font-size: 34px;
+  letter-spacing: -1.4px;
+  line-height: 1.15;
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.orderHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+.orderHeader p,
+.timeline p,
+.ticket p,
+.statNote,
+.orders small,
+.demoPace {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.orderCheck,
+.historyIcon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: #e2f8ed;
+  color: var(--green);
+}
+.trackGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+.trackLeft,
+.receiptSide {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.etaBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #e7f9ef;
+  color: #0b704b;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 5px 9px;
+  font-variant-numeric: tabular-nums;
+}
+.timeline p {
+  margin-top: 6px;
+}
+.timeline ol {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0;
+}
+.timeline li {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  font-weight: 700;
+  color: #77767e;
+  position: relative;
+}
+.timeline li + li {
+  margin-top: 20px;
+}
+.timeline li span {
+  background: #f4f4f6;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.timeline li:not(:last-child):after {
+  content: '';
+  width: 2px;
+  height: 20px;
+  background: var(--line);
+  position: absolute;
+  left: 15px;
+  top: 100%;
+}
+.timeline li.past {
+  color: var(--green);
+}
+.timeline li.past span {
+  background: #e2f8ed;
+}
+.timeline li.past:after {
+  background: #8ed6ae;
+}
+.timeline li.present {
+  color: var(--ink);
+  font-weight: 800;
+}
+.timeline li.present span {
+  background: var(--green);
+  color: white;
+  box-shadow: 0 0 0 4px #dff8ec;
+  animation: enter 0.35s ease;
+}
+.timeline li.present small {
+  color: var(--green);
+  margin-left: auto;
+}
+.demoPace,
+.itemLine,
+.parcel {
+  border-top: 1px dashed var(--line);
+  padding-top: 13px;
+  margin-top: 13px;
+  flex-wrap: wrap;
+}
+.demoPace .text {
+  font-size: 13px;
+}
+.ticket {
+  border-radius: 21px;
+  background: #fff5ee;
+  border: 1px solid #ffdfcb;
+  overflow: hidden;
+  position: relative;
+}
+.ticketHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  color: #6f320e;
+}
+.ticketHead svg {
+  color: var(--accent);
+}
+.tear {
+  border-top: 2px dashed #ffd0b0;
+  padding: 20px 25px;
+  position: relative;
+}
+.tear:before,
+.tear:after {
+  content: '';
+  position: absolute;
+  top: -12px;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  border: 1px solid #ffdfcb;
+  left: -11px;
+}
+.tear:after {
+  left: auto;
+  right: -11px;
+}
+.tear strong {
+  display: block;
+  font-size: 34px;
+  letter-spacing: 6px;
+  font-variant-numeric: tabular-nums;
+  margin: 2px 0;
+}
+.tear button {
+  margin-top: 12px;
+}
+.receipt .itemLine {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.receipt .billCompare {
+  margin-top: 16px;
+}
+.receipt .demoNote {
+  margin-top: 16px;
+}
+.groupSum,
+.parcel {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.parcel {
+  margin-top: 14px;
+}
+.savingsHero {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 18px;
+  margin: 20px 0 10px;
+  padding: 25px 30px;
+  border-radius: 22px;
+  color: #095d40;
+  background: #e9f9ef;
+}
+.savingsHero div + div {
+  border-left: 1px solid #c8e9d4;
+  padding-left: 25px;
+}
+.savingsHero strong {
+  font-size: 32px;
+  display: block;
+  letter-spacing: -1px;
+}
+.savingsHero span {
+  font-weight: 700;
+}
+.statNote {
+  margin-bottom: 28px;
+}
+.historyList {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.orderRow {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 16px 20px;
+}
+.orderRow:hover {
+  border-color: #ffc8aa;
+}
+.historyIcon {
+  background: #fff1e8;
+  color: var(--accent);
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+}
+.historyName {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.historyBill {
+  text-align: right;
+}
+.orderRow small {
+  display: block;
+  margin-top: 3px;
+}
+.orderRow .green {
+  font-weight: 800;
+  color: var(--green);
+}
+.orderLink {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+.orderLink svg {
+  width: 20px;
+}
+.orderLink.current {
+  color: var(--green);
+}
+@media (max-width: 1050px) {
+  .orderLink span {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  .trackGrid {
+    align-items: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .receiptSide,
+  .trackLeft {
+    display: contents;
+  }
+  .trackGrid section {
+    width: 100%;
+  }
+  .ticket {
+    order: -1;
+  }
+  .receipt {
+    order: 2;
+  }
+  .orderHeader {
+    margin-bottom: 16px;
+    gap: 12px;
+  }
+  .orderCheck {
+    width: 44px;
+    height: 44px;
+  }
+  .orders h1 {
+    font-size: 26px;
+  }
+  .orders .panel {
+    padding: 16px;
+  }
+  .orders h3 {
+    font-size: 17px;
+  }
+  .ticketHead,
+  .tear {
+    padding: 14px 18px;
+  }
+  .tear strong {
+    font-size: 28px;
+  }
+  .savingsHero {
+    grid-template-columns: 1fr 1fr;
+    padding: 16px 20px;
+    gap: 8px;
+  }
+  .savingsHero div:first-child {
+    grid-column: 1/-1;
+  }
+  .savingsHero div + div {
+    border: 0;
+    padding: 0;
+    font-size: 13px;
+  }
+  .savingsHero div + div strong {
+    font-size: 21px;
+  }
+  .orders .orderRow {
+    gap: 9px;
+    padding: 14px;
+  }
+  .orderRow small,
+  .demoPace {
+    font-size: 11px;
+  }
+  .orderRow .historyIcon {
+    display: none;
+  }
+  .historyBill {
+    max-width: 42%;
+  }
+  .orderRow > b,
+  .orderRow b {
+    font-size: 14px;
+  }
+}
+@media (max-width: 520px) {
+  .orderLink {
+    position: absolute;
+    right: 5%;
+    bottom: 17px;
+    background: #f6f6f7;
+    border-left: 1px solid #ddd;
+    padding: 3px 6px 3px 10px;
+    border-radius: 0 8px 8px 0;
+  }
+  nav .search {
+    padding-right: 46px;
+  }
+  .billCompare {
+    font-size: 13px;
+  }
+  .billCompare tfoot > * :is(th, td) {
+    font-size: 14px;
+  }
+  .orderNav .text,
+  .orderNav .back {
+    font-size: 13px;
+  }
+}
+
+.historyTabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.historyTabs button {
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  font-size: 13px;
+  padding: 7px 12px;
+}
+.historyTabs button[aria-pressed='true'] {
+  background: var(--ink);
+  color: white;
+}
+.orderHeader > div {
+  min-width: 0;
+}
+.billCompare {
+  overflow-wrap: anywhere;
+}
+.orders .ticket .eyebrow {
+  letter-spacing: 1px;
+}
+.orders .ticket .primary {
+  margin-top: 13px;
+}
+@media (max-width: 360px) {
+  .historyTabs button {
+    font-size: 12px;
+    padding: 6px 9px;
+  }
+  .timeline h3 {
+    font-size: 15px;
+  }
+  .timeline .etaBadge {
+    font-size: 11px;
+    flex: none;
+  }
+  .orderHeader {
+    gap: 8px;
+  }
+}

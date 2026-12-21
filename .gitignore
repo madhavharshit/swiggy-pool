@@ -5,3 +5,5 @@ dist/
 !.env.example
 *.sqlite*
 .DS_Store
+
+.pool-data/

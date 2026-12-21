@@ -2,9 +2,31 @@
   "name": "swiggy-pool",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "demo": "node src/demo.ts",
-    "test": "node --test test/*.test.ts"
+    "test": "node --test test/*.test.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint src test vite.config.ts"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.2",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "lucide-react": "^1.34.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.4.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "oxlint": "^1.92.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.6"
   }
 }

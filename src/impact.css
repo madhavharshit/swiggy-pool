@@ -1,0 +1,868 @@
+.judgeLink {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 800;
+  gap: 3px;
+  font-size: 13px;
+  color: #b23f0a;
+  text-decoration: none;
+}
+.judgeLink:hover {
+  text-decoration: underline;
+}
+.impact {
+  background: #fbfaf8;
+  min-height: 100vh;
+  --pine: #164c39;
+  --cash: #08774f;
+  --dull: #64676d;
+  --warm: #bc4209;
+  font-variant-numeric: tabular-nums;
+}
+.impact .wrap {
+  max-width: 1040px;
+}
+.impact a {
+  text-decoration: none;
+}
+.impact nav {
+  height: 70px;
+  gap: 22px;
+}
+.impact nav .text {
+  color: #46444a;
+  font-size: 13px;
+}
+.impact nav .text:hover {
+  color: var(--accent);
+}
+.campusScope {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.campusScope svg {
+  position: absolute;
+  left: 12px;
+  pointer-events: none;
+}
+.campusScope svg:last-child {
+  left: auto;
+  right: 10px;
+}
+.campusScope select {
+  appearance: none;
+  cursor: pointer;
+  border: 1px solid #e9e6e1;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  background: white;
+  padding: 9px 32px 9px 38px;
+  margin: 0;
+  width: auto;
+}
+.impact main {
+  padding-top: 38px;
+}
+.demoIntro,
+.scenarioBar,
+.lastTotal,
+.deliveryArt,
+.projectedGmv,
+.legend,
+.trade,
+.quickModel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.impact .eyebrow,
+.impact .cap {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+.signal {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  letter-spacing: 0;
+  color: var(--cash);
+  border-left: 1px solid #dcdad2;
+  padding-left: 12px;
+  margin-left: 3px;
+}
+.signal i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.signal.dim {
+  color: #8d5a20;
+}
+.demoIntro h1,
+.calcHead h2 {
+  margin: 7px 0;
+  font-size: 38px;
+  letter-spacing: -1.65px;
+  line-height: 1.15;
+}
+.impact p {
+  font-size: 14px;
+  color: var(--dull);
+  font-weight: 600;
+}
+.impact .primary {
+  font-size: 14px;
+}
+.evidence,
+.modelGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.03fr) minmax(0, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+.lastPool,
+.demoStats,
+.secondaryStats,
+.assumptions,
+.outputCard,
+.economics {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lastPool {
+  background: #153f32;
+  color: white;
+  padding: 24px 28px;
+  border: 0;
+}
+.lastPool .cap {
+  color: #b2dcc7;
+}
+.gatePill {
+  color: white;
+  border: 1px solid #ffffff42;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: none;
+}
+.lastPool h2 {
+  font-size: 26px;
+  margin: 6px 0 14px;
+}
+.lastPool a,
+.lastPool p {
+  color: #e2f8ec;
+  font-size: 13px;
+}
+.lastPool a {
+  display: inline-block;
+  font-weight: 800;
+  margin-top: 24px;
+  border-bottom: 1px solid #c3e7d4;
+}
+.deliveryArt {
+  gap: 10px;
+  margin: 4px 0 9px;
+}
+.bags {
+  display: flex;
+}
+.bags span,
+.drop {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #ffdfbb;
+  border-radius: 11px;
+  color: #843608;
+  transform: rotate(-6deg);
+  border: 2px solid #153f32;
+}
+.bags span:nth-child(even) {
+  background: #fff5de;
+  transform: rotate(5deg);
+}
+.bags span + span {
+  margin-left: -4px;
+}
+.drop {
+  background: #ff7833;
+  color: white;
+  transform: none;
+  border: 0;
+  border-radius: 50%;
+  flex: none;
+}
+.road {
+  flex: 1;
+  position: relative;
+  border-bottom: 2px dashed #a7d1b4;
+}
+.road svg {
+  position: absolute;
+  left: 55%;
+  top: 0;
+  background: #153f32;
+  box-sizing: content-box;
+  transform: translate(-50%, -55%);
+  padding: 0 6px;
+  color: white;
+}
+.lastTotal {
+  gap: 10px;
+  margin: 18px 0 8px;
+  padding-top: 14px;
+  border-top: 1px solid #ffffff35;
+}
+.impact small {
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--dull);
+  display: block;
+}
+.lastPool small,
+.lastPool .receiptCaption {
+  color: #b8dbca;
+  font-size: 12px;
+}
+.lastTotal b,
+.demoStats b,
+.secondaryStats b,
+.projectedGmv b,
+.forecastStats b {
+  display: block;
+  letter-spacing: -0.7px;
+  font-size: 22px;
+}
+.lastTotal div:last-child b {
+  color: #a9f2c6;
+}
+.demoStats,
+.secondaryStats,
+.forecastStats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: hidden;
+}
+.demoStats > div,
+.secondaryStats > div {
+  padding: 21px 24px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.demoStats > div:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+.demoStats > div:nth-child(n + 3) {
+  border-top: 1px solid var(--line);
+}
+.demoStats span {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 800;
+}
+.demoStats svg {
+  width: 17px;
+  height: 17px;
+  color: var(--accent);
+}
+.demoStats b {
+  font-size: 28px;
+  margin: 4px 0;
+}
+.secondaryStats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 16px;
+  padding: 18px 0;
+}
+.secondaryStats > div {
+  padding: 0 22px;
+  justify-content: flex-start;
+}
+.secondaryStats > div + div {
+  border-left: 1px solid var(--line);
+}
+.secondaryStats small:first-child {
+  font-size: 13px;
+  font-weight: 800;
+  color: #4d4c51;
+}
+.secondaryStats b {
+  margin: 2px 0;
+}
+.impact details {
+  margin: 15px 0 0;
+}
+.impact details summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #55575a;
+  cursor: pointer;
+}
+.impact summary svg {
+  width: 16px;
+}
+.impact details[open] svg {
+  transform: rotate(180deg);
+}
+.impact details p {
+  max-width: 90ch;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+#calculator {
+  border-top: 1px solid #dfdfdb;
+  padding-top: 32px;
+  margin-top: 34px;
+  scroll-margin-top: 78px;
+}
+.calcHead h2 {
+  font-size: 32px;
+}
+.calcHead p {
+  max-width: 76ch;
+}
+.scenarioBar {
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+.scenarioBar > div {
+  display: inline-flex;
+  background: #eeece8;
+  border-radius: 12px;
+  padding: 4px;
+  gap: 3px;
+}
+.scenarioBar button {
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 9px;
+  color: #585354;
+}
+.scenarioBar button[aria-pressed='true'] {
+  background: white;
+  box-shadow: 0 1px 3px #3328001c;
+  color: var(--warm);
+}
+.scenarioBar .text {
+  color: var(--warm);
+  padding: 0;
+  font-size: 13px;
+}
+.modelGrid {
+  margin-top: 16px;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+}
+.assumptions section,
+.outputCard,
+.economics {
+  padding: 22px 26px;
+}
+.assumptions section + section {
+  border-top: 1px solid var(--line);
+}
+.impact h3 {
+  font-size: 18px;
+  letter-spacing: -0.45px;
+}
+.lever {
+  margin-top: 15px;
+}
+.lever label {
+  margin: 0;
+  font-weight: 700;
+  font-size: 13px;
+  display: block;
+}
+.lever input[type='range'] {
+  width: 100%;
+  cursor: pointer;
+  accent-color: var(--accent);
+  display: block;
+  margin: 6px 0 0;
+  height: 16px;
+  padding: 0;
+}
+.amountField {
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  background: #f7f5f3;
+  padding: 4px 8px;
+  gap: 2px;
+  flex: none;
+}
+.amountField:focus-within {
+  outline: 2px solid var(--accent);
+}
+.amountField input {
+  font: inherit;
+  background: transparent;
+  text-align: right;
+  appearance: textfield;
+  width: 5.3ch;
+  padding: 0;
+  border: 0;
+  outline: none;
+}
+.amountField input::-webkit-inner-spin-button,
+.amountField input::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.projections {
+  display: grid;
+  gap: 16px;
+  scroll-margin-top: 80px;
+  min-width: 0;
+}
+.outputCard {
+  background: #fff4ea;
+  border-color: #f9dec7;
+}
+.outputCard > .row {
+  font-weight: 800;
+  color: var(--warm);
+  font-size: 12px;
+}
+.projectedGmv {
+  margin: 17px 0 14px;
+  align-items: start;
+}
+.projectedGmv small {
+  color: #574637;
+  font-weight: 700;
+  font-size: 13px;
+}
+.projectedGmv b {
+  font-size: 27px;
+}
+.projectedGmv > div:last-child b {
+  color: #a83800;
+}
+.gmvBar {
+  display: flex;
+  overflow: hidden;
+  border-radius: 10px;
+  height: 13px;
+  background: #efdfd0;
+}
+.gmvBar i,
+.legend span:first-child:before {
+  background: #284e42;
+}
+.gmvBar i + i,
+.legend span + span:before {
+  background: var(--accent);
+}
+.gmvBar i {
+  transition: width 0.24s ease;
+}
+.legend {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.legend span:before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.forecastStats {
+  gap: 12px 18px;
+  margin: 19px 0;
+  padding-top: 15px;
+  border-top: 1px solid #f4d7c0;
+}
+.outputCard p.perOrder {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  color: #714020;
+}
+.economics p {
+  font-size: 13px;
+  margin-top: 6px;
+}
+.economics table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 14px 0;
+  font-size: 13px;
+}
+.economics :is(th, td) {
+  text-align: right;
+  padding: 7px 0 7px 5px;
+  font-weight: 600;
+}
+.economics th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+.economics thead th {
+  color: var(--dull);
+  font-size: 12px;
+}
+.economics tr {
+  border-bottom: 1px solid #f0eeeb;
+}
+.economics .sumRow > * {
+  font-weight: 800;
+}
+.trade {
+  background: #f7f6f4;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 12px 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+.trade b {
+  display: block;
+  font-size: 16px;
+}
+.delta {
+  border-radius: 13px;
+  padding: 14px 16px;
+  background: #e7f7ef;
+  margin-top: 16px;
+  color: #106344;
+}
+.delta b {
+  font-size: 20px;
+  flex: none;
+}
+.delta p {
+  font-size: 12px;
+  color: inherit;
+}
+.delta.loss {
+  color: #992f22;
+  background: #fff0eb;
+}
+.quickModel {
+  display: none;
+}
+.impact footer a {
+  color: var(--warm);
+  font-weight: 800;
+  display: inline-block;
+  margin-left: 16px;
+}
+@media (max-width: 900px) {
+  .demoStats > div,
+  .secondaryStats > div {
+    padding: 16px;
+  }
+  .lastPool,
+  .assumptions section,
+  .outputCard,
+  .economics {
+    padding: 19px;
+  }
+  .secondaryStats {
+    padding: 0;
+  }
+  .demoStats b,
+  .projectedGmv b {
+    font-size: 23px;
+  }
+  .lastTotal b,
+  .secondaryStats b {
+    font-size: 19px;
+  }
+  .lastTotal small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 760px) {
+  .impact nav {
+    height: 62px;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 0;
+  }
+  .impact nav .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  .impact nav .text {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .impact nav .text svg {
+    width: 15px;
+  }
+  .impact .campusScope {
+    margin: 0 auto;
+  }
+  .campusScope select {
+    font-size: 12px;
+    padding: 8px 23px 8px 10px;
+  }
+  .campusScope svg:first-child {
+    display: none;
+  }
+  .impact main {
+    padding-top: 22px;
+  }
+  .demoIntro {
+    align-items: start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .demoIntro h1,
+  .calcHead h2 {
+    font-size: 28px;
+  }
+  .impact p {
+    font-size: 13px;
+  }
+  .demoIntro .primary {
+    font-size: 13px;
+    min-height: 40px;
+    padding: 8px 14px;
+  }
+  .evidence,
+  .modelGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .secondaryStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 14px;
+  }
+  .secondaryStats > div:nth-child(3) {
+    border-left: 0;
+  }
+  .secondaryStats > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+  .demoStats span,
+  .secondaryStats small:first-child {
+    font-size: 12px;
+  }
+  .demoStats b {
+    font-size: 22px;
+  }
+  .demoStats small,
+  .secondaryStats small {
+    font-size: 11px;
+  }
+  .lastPool h2 {
+    font-size: 22px;
+  }
+  .impact .cap {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .impact .lastPool p {
+    font-size: 12px;
+  }
+  .lastTotal b {
+    font-size: 17px;
+  }
+  .lastTotal small {
+    font-size: 10px;
+  }
+  .scenarioBar button {
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+  .scenarioBar {
+    gap: 12px;
+  }
+  .quickModel {
+    display: flex;
+    position: sticky;
+    top: 62px;
+    z-index: 2;
+    margin-top: 15px;
+    gap: 6px;
+    background: #173f33;
+    color: #cce5da;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 11px;
+  }
+  .quickModel b {
+    display: block;
+    color: white;
+    font-size: 16px;
+  }
+  .quickModel a {
+    color: white;
+    border-radius: 50%;
+    background: #ffffff25;
+    padding: 5px;
+  }
+  #results {
+    scroll-margin-top: 140px;
+  }
+  .impact .method {
+    margin-top: 20px;
+  }
+  .impact footer a {
+    margin: 12px auto;
+    display: block;
+  }
+}
+@media (max-width: 390px) {
+  .bags span {
+    width: 29px;
+    height: 32px;
+  }
+  .demoStats svg {
+    display: none;
+  }
+  .demoStats > div,
+  .secondaryStats > div,
+  .outputCard,
+  .economics,
+  .lastPool {
+    padding: 14px;
+  }
+  .impact nav .brand img {
+    width: 24px;
+  }
+  .impact nav .text svg {
+    display: none;
+  }
+  .impact .cap {
+    font-size: 9px;
+  }
+  .lastTotal {
+    gap: 6px;
+  }
+  .lastTotal b {
+    font-size: 16px;
+  }
+  .projectedGmv b {
+    font-size: 20px;
+  }
+  .projectedGmv small,
+  .economics table {
+    font-size: 12px;
+  }
+  .delta .row {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gmvBar i {
+    transition: none;
+  }
+}
+.sensitivity {
+  margin-top: 20px;
+  padding: 22px 26px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 48px;
+  align-items: center;
+}
+.sensitivity h3 {
+  margin: 7px 0;
+}
+.sensitivity p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+.sizePlot button {
+  display: grid;
+  grid-template-columns: 82px 1fr 77px;
+  align-items: center;
+  width: 100%;
+  gap: 6px;
+  font-size: 13px;
+  border-radius: 7px;
+  padding: 8px 11px 8px 9px;
+  border: 1px solid transparent;
+}
+.sizePlot button:hover {
+  background: #f8f8f8;
+}
+.sizePlot button[aria-pressed='true'] {
+  border-color: #f8ba95;
+  background: #fff5ed;
+}
+.sizePlot b {
+  text-align: right;
+}
+.axis {
+  position: relative;
+  height: 9px;
+}
+.axis:before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -15px;
+  height: 39px;
+  width: 1px;
+  background: #d6d6d2;
+}
+.axis i {
+  background: #18875f;
+  display: block;
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  border-radius: 0 5px 5px 0;
+}
+.axis i.negative {
+  left: auto;
+  right: 50%;
+  border-radius: 5px 0 0 5px;
+  background: #c64a2a;
+}
+@media (max-width: 760px) {
+  .sensitivity {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 16px;
+  }
+  .sizePlot button {
+    grid-template-columns: 68px 1fr 64px;
+    font-size: 12px;
+    padding-inline: 5px;
+  }
+}
